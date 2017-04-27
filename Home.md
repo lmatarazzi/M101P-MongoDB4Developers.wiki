@@ -11,11 +11,11 @@ Welcome to the M101P-MongoDB4Developers wiki!
 * E) (Videos) [Installing MongoDB WIN ](https://youtu.be/sBdaRlgb4N8)
 * F) (Videos) [JSON](https://youtu.be/YgE9GugiB58)
 ***Quiz --> [F](https://github.com/lmatarazzi/M101P-MongoDB4Developers/blob/master/WEEK_1/F.Quiz.JPG)***
-* G) --> [BSON](https://youtu.be/Iun2ei_XlWw)
+* G) (Videos) [BSON](https://youtu.be/Iun2ei_XlWw)
 ***[ASSERT](https://github.com/lmatarazzi/M101P-MongoDB4Developers/blob/master/WEEK_1/G.ASSERT.JPG)***
-* H) --> [Intro to Creating and Reading Documents](https://youtu.be/8To9enkSUHI)
-* --> [TBD](https://youtu.be/vHmoNiXUBQs)
-* --> [TBD](https://youtu.be/kQpJYH_g_Ag)
+* H) (Videos) [Intro to Creating and Reading Documents](https://youtu.be/8To9enkSUHI)
+* I) (Videos) [Application Architecture Overview](https://youtu.be/vHmoNiXUBQs)
+* L) (Videos) [Installing Python (windows)](https://youtu.be/kQpJYH_g_Ag)
 * --> [TBD](https://youtu.be/FMBHl_vTZh4)
 * --> [TBD](https://youtu.be/vSA7S2xoOn8)
 * --> [TBD](https://youtu.be/WKHPzT7KoAA)
