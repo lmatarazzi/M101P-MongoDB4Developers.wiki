@@ -2,7 +2,7 @@ Welcome to the M101P-MongoDB4Developers wiki!
 
 (N.B. Please install MongoDB 3.2.x. We will use MongoDB 3.2 for this course.)
 
-**Chapter 1:Introduction**
+**Chapter 1:Introduction (Videos)**
 * A) --> [Welcome to M101P](https://youtu.be/VB0ShLzNMRM) > Quiz --> [QUIZ A](https://github.com/lmatarazzi/M101P-MongoDB4Developers/wiki/QUIZ) 
 * B) --> [What is MongoDB](https://youtu.be/L-v-PBVLSe4)
 * C) --> [Overview of Building an App with MongoDB](https://youtu.be/_e0J06elxb8)
