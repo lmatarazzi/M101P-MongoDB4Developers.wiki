@@ -23,8 +23,10 @@ Welcome to the M101P-MongoDB4Developers wiki!
 * Q) (Videos) [Introduction to Our Class Project, The Blog](https://youtu.be/ePi3kDoexoM)
 * R) (Videos) [Blog in Relational Tables](https://youtu.be/boR2y9MHCa0)
 ***Quiz --> [R](https://github.com/lmatarazzi/M101P-MongoDB4Developers/blob/master/WEEK_1/R.ASSERT.JPG)***
-*  (Videos) [TBD](https://youtu.be/ZjwCzyqKVdY)
-*  (Videos) [TBD](https://youtu.be/6XE3wZCPiZ8)
+* S) (Videos) [Blog in Documents](https://youtu.be/ZjwCzyqKVdY)
+***Quiz --> [S](https://github.com/lmatarazzi/M101P-MongoDB4Developers/blob/master/WEEK_1/S.ASSERT.JPG)***
+* T) (Videos) [Introduction to Schema Desing](https://youtu.be/6XE3wZCPiZ8)
+***Quiz --> [T](https://github.com/lmatarazzi/M101P-MongoDB4Developers/blob/master/WEEK_1/T.ASSERT.JPG)***
 *  (Videos) [TBD](https://youtu.be/-cAtffa59FM) 
 * --> [TBD](https://youtu.be/H1BOYfbnPq8) 
 * --> [TBD](https://youtu.be/vNyIZNWK0rw)
