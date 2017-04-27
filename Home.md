@@ -12,6 +12,7 @@ Welcome to the M101P-MongoDB4Developers wiki!
 * F) (Videos) [JSON](https://youtu.be/YgE9GugiB58)
 ***Quiz --> [F](https://github.com/lmatarazzi/M101P-MongoDB4Developers/blob/master/WEEK_1/F.Quiz.JPG)***
 * G) --> [BSON](https://youtu.be/Iun2ei_XlWw)
+***[ASSERT](https://github.com/lmatarazzi/M101P-MongoDB4Developers/blob/master/WEEK_1/G.ASSERT.JPG)***
 * H) --> [Intro to Creating and Reading Documents](https://youtu.be/8To9enkSUHI)
 * --> [TBD](https://youtu.be/vHmoNiXUBQs)
 * --> [TBD](https://youtu.be/kQpJYH_g_Ag)
