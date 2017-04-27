@@ -73,10 +73,12 @@ you should get a different number.
  
 [Solution 1.1](https://github.com/lmatarazzi/M101P-MongoDB4Developers/blob/master/WEEK_1/HW1.1)
 
-#### 
+#### Home Work 1.2
+ 
 [Solution 1.2](https://github.com/lmatarazzi/M101P-MongoDB4Developers/blob/master/WEEK_1/HW1.2)
 
-#### 
+#### Home Work 1.3 
+
 [Solution 1.3](https://github.com/lmatarazzi/M101P-MongoDB4Developers/blob/master/WEEK_1/HW1.3)
 
 **Chapter 2:CRUD**
