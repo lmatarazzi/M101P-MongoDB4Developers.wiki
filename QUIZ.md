@@ -1,1 +1,1 @@
-![Quiz](https://drive.google.com/file/d/0B9SDtvUF7wKleHB4Um1acVMta00/view?usp=sharing)
+![Quiz](https://drive.google.com/file/d/0B9SDtvUF7wKleHB4Um1acVMta00/view)
