@@ -51,7 +51,7 @@ Welcome to the M101P-MongoDB4Developers wiki!
 * AF) (Videos) [Bottle Framework: Handling Form Content](https://youtu.be/sUUT-gIS5ik)
 * AG) (Videos) [Bottle Framework: Using Cookies](https://youtu.be/Wk_1Lz_-gk4)
 * AH) (Videos) [Pymongo: Exception Processing](https://youtu.be/PQcw61hVTJM)        
-#### 
+#### Home Work 1.1
 Install MongoDB on your computer and run it on the standard port.
 Download the HW1-1 from the Download Handout link and uncompress it.
 Use mongorestore to restore the dump into your running mongod. 
@@ -69,7 +69,8 @@ Please provide the value corresponding to the "answer" key from the document ret
 
 hint: if you got back a document that looks like { "_id": 1234, "answer": 2468 }, you would put in 2468 (with no spaces) for your answer.
 This is not the correct number; 
-you should get a different number. 
+you should get a different number.
+ 
 [Solution 1.1](https://github.com/lmatarazzi/M101P-MongoDB4Developers/blob/master/WEEK_1/HW1.1)
 
 #### 
