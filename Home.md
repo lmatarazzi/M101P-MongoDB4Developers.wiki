@@ -43,14 +43,14 @@ Welcome to the M101P-MongoDB4Developers wiki!
 ***Quiz --> [J](https://github.com/lmatarazzi/M101P-MongoDB4Developers/blob/master/WEEK_1/J.Quiz.JPG)***
 * K) (Videos) [Python: for Loops, with Dicts](https://youtu.be/HHTICY6rUGI)
 ***Quiz --> [K](https://github.com/lmatarazzi/M101P-MongoDB4Developers/blob/master/WEEK_1/K.Quiz.JPG)***
-* --> [TBD](https://youtu.be/TEdFAheS5UE)
-* --> [TBD](https://youtu.be/PizwcirYuGY)
-* --> [TBD](https://youtu.be/tA9MN7SEp94)
-* --> [TBD](https://youtu.be/x5TlvbWxjL0)
-* --> [TBD](https://youtu.be/GUFDtACjFcc)
-* --> [TBD](https://youtu.be/sUUT-gIS5ik)
-* --> [TBD](https://youtu.be/Wk_1Lz_-gk4)
-* --> [TBD](https://youtu.be/PQcw61hVTJM)        
+* AA) (Videos) [Python: While Loop](https://youtu.be/TEdFAheS5UE)
+* AB) (Videos) [Python: Function Calls](https://youtu.be/PizwcirYuGY)
+* AC) (Videos) [Python: Exeception Handling](https://youtu.be/tA9MN7SEp94)
+* AD) (Videos) [Bottle Framework: URL Handler](https://youtu.be/x5TlvbWxjL0)
+* AE) (Videos) [Bottle Framework: Using Views](https://youtu.be/GUFDtACjFcc)
+* AF) (Videos) [Bottle Framework: Handling Form Content](https://youtu.be/sUUT-gIS5ik)
+* AG) (Videos) [Bottle Framework: Using Cookies](https://youtu.be/Wk_1Lz_-gk4)
+* AH) (Videos) [Pymongo: Exception Processing](https://youtu.be/PQcw61hVTJM)        
 
 **Chapter 2:CRUD**
 
