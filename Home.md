@@ -31,12 +31,15 @@ Welcome to the M101P-MongoDB4Developers wiki!
 ***Quiz --> [U](https://github.com/lmatarazzi/M101P-MongoDB4Developers/blob/master/WEEK_1/U.Quiz.JPG)***
 * V) (Videos) [Python List](https://youtu.be/H1BOYfbnPq8) 
 ***Quiz --> [V](https://github.com/lmatarazzi/M101P-MongoDB4Developers/blob/master/WEEK_1/V.Quiz.JPG)***
-* --> [TBD](https://youtu.be/vNyIZNWK0rw)
-* --> [TBD](https://youtu.be/QXUMUvHB2Ws)
-* --> [TBD](https://youtu.be/_AbCyE0uKmE)
-* --> [TBD](https://youtu.be/9k1XvuoGdrk)
-* --> [TBD](https://youtu.be/zMqLCtf3ML4)
-* --> [TBD](https://youtu.be/HHTICY6rUGI)
+* Z) (Videos) [Python Lists,Slice Operator](https://youtu.be/vNyIZNWK0rw)
+***Quiz --> [Z](https://github.com/lmatarazzi/M101P-MongoDB4Developers/blob/master/WEEK_1/Z.Quiz.JPG)***
+* X) (Videos) [Python Lists, Inclusion](https://youtu.be/QXUMUvHB2Ws)
+***Quiz --> [X](https://github.com/lmatarazzi/M101P-MongoDB4Developers/blob/master/WEEK_1/X.Quiz.JPG)***
+* Y) (Videos) [Python Working with Dicts](https://youtu.be/_AbCyE0uKmE)
+***Quiz --> [Y](https://github.com/lmatarazzi/M101P-MongoDB4Developers/blob/master/WEEK_1/Y.Quiz.JPG)***
+* W) (Videos) [TBD](https://youtu.be/9k1XvuoGdrk)
+* J) (Videos) [TBD](https://youtu.be/zMqLCtf3ML4)
+* K) (Videos) [TBD](https://youtu.be/HHTICY6rUGI)
 * --> [TBD](https://youtu.be/TEdFAheS5UE)
 * --> [TBD](https://youtu.be/PizwcirYuGY)
 * --> [TBD](https://youtu.be/tA9MN7SEp94)
