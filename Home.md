@@ -51,7 +51,9 @@ Welcome to the M101P-MongoDB4Developers wiki!
 * AF) (Videos) [Bottle Framework: Handling Form Content](https://youtu.be/sUUT-gIS5ik)
 * AG) (Videos) [Bottle Framework: Using Cookies](https://youtu.be/Wk_1Lz_-gk4)
 * AH) (Videos) [Pymongo: Exception Processing](https://youtu.be/PQcw61hVTJM)        
-
+# [Exercize 1.1](https://github.com/lmatarazzi/M101P-MongoDB4Developers/blob/master/WEEK_1/HW1.1)
+# [Exercize 1.2](https://github.com/lmatarazzi/M101P-MongoDB4Developers/blob/master/WEEK_1/HW1.2)
+# [Exercize 1.3](https://github.com/lmatarazzi/M101P-MongoDB4Developers/blob/master/WEEK_1/HW1.3)
 **Chapter 2:CRUD**
 
 **Chapter 3:Schema Design**
