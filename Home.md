@@ -7,9 +7,9 @@ Welcome to the M101P-MongoDB4Developers wiki!
 ***Quiz --> [A](https://github.com/lmatarazzi/M101P-MongoDB4Developers/wiki/QUIZ)*** 
 * B) (Videos) [What is MongoDB](https://youtu.be/L-v-PBVLSe4)
 * C) (Videos) [Overview of Building an App with MongoDB](https://youtu.be/_e0J06elxb8)
-* D) --> [Installing MongoDB MAC ](https://youtu.be/_WJ8m5QHvwc)
-* E) --> [Installing MongoDB WIN ](https://youtu.be/sBdaRlgb4N8)
-* F) --> [JSON](https://youtu.be/YgE9GugiB58)
+* D) (Videos) [Installing MongoDB MAC ](https://youtu.be/_WJ8m5QHvwc)
+* E) (Videos) [Installing MongoDB WIN ](https://youtu.be/sBdaRlgb4N8)
+* F) (Videos) [JSON](https://youtu.be/YgE9GugiB58)
 * G) --> [BSON](https://youtu.be/Iun2ei_XlWw)
 * H) --> [Intro to Creating and Reading Documents](https://youtu.be/8To9enkSUHI)
 * --> [TBD](https://youtu.be/vHmoNiXUBQs)
