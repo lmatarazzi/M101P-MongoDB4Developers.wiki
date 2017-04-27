@@ -2,7 +2,7 @@ Welcome to the M101P-MongoDB4Developers wiki!
 
 (N.B. Please install MongoDB 3.2.x. We will use MongoDB 3.2 for this course.)
 
-**##Chapter 1:Introduction**
+##Chapter 1:Introduction**
 * A) (Videos) [Welcome to M101P](https://youtu.be/VB0ShLzNMRM) 
 ***Quiz --> [A](https://github.com/lmatarazzi/M101P-MongoDB4Developers/wiki/QUIZ)*** 
 * B) (Videos) [What is MongoDB](https://youtu.be/L-v-PBVLSe4)
@@ -81,7 +81,7 @@ you should get a different number.
 
 [Solution 1.3](https://github.com/lmatarazzi/M101P-MongoDB4Developers/blob/master/WEEK_1/HW1.3)
 
-**##Chapter 2:CRUD**
+##Chapter 2:CRUD**
 
 **Chapter 3:Schema Design**
 
