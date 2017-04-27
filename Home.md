@@ -29,7 +29,8 @@ Welcome to the M101P-MongoDB4Developers wiki!
 ***Quiz --> [T](https://github.com/lmatarazzi/M101P-MongoDB4Developers/blob/master/WEEK_1/T.ASSERT.JPG)***
 * U) (Videos) [Introduction to python](https://youtu.be/-cAtffa59FM) 
 ***Quiz --> [U](https://github.com/lmatarazzi/M101P-MongoDB4Developers/blob/master/WEEK_1/U.Quiz.JPG)***
-* --> [TBD](https://youtu.be/H1BOYfbnPq8) 
+* V) (Videos) [TBD](https://youtu.be/H1BOYfbnPq8) 
+***Quiz --> [V](https://github.com/lmatarazzi/M101P-MongoDB4Developers/blob/master/WEEK_1/V.Quiz.JPG)***
 * --> [TBD](https://youtu.be/vNyIZNWK0rw)
 * --> [TBD](https://youtu.be/QXUMUvHB2Ws)
 * --> [TBD](https://youtu.be/_AbCyE0uKmE)
