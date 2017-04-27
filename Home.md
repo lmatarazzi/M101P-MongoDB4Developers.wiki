@@ -13,7 +13,11 @@ Welcome to the M101P-MongoDB4Developers wiki!
 * H) --> [Intro to Creating and Reading Documents](https://youtu.be/8To9enkSUHI)
           
 **Chapter 2:CRUD**
+
 **Chapter 3:Schema Design**
+
 **Chapter 4:Performance**
+
 **Chapter 5:Aggregation Framework**
+
 **Chapter 6:Application Engineering**
